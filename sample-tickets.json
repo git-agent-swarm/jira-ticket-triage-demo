@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Checkout form fails when customers choose same-day service",
+    "description": "Three customers reported that checkout errors after they pick same-day service. We are losing paid jobs and the office is manually calling people back.",
+    "source": "website",
+    "customer": "VoltWorks Electrical",
+    "email": "ops@example.com",
+    "severity": "high",
+    "blockedUsers": 3,
+    "revenueImpact": 2400,
+    "tags": ["checkout", "lead-capture"]
+  },
+  {
+    "title": "Add weekly property maintenance summary",
+    "description": "Property managers want a Friday digest showing open high-priority tickets, vendors waiting on approval, and tenants with repeat issues.",
+    "source": "client-call",
+    "customer": "LeasePilot Demo",
+    "severity": "medium",
+    "blockedUsers": 0,
+    "revenueImpact": 0,
+    "tags": ["reporting", "property-management"]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "jira-ticket-triage-demo",
+  "version": "1.0.0",
+  "description": "Jira Cloud ticket triage and issue payload proof with mocked tests.",
+  "type": "module",
+  "main": "src/jiraTicketTriage.js",
+  "scripts": {
+    "start": "node src/cli.js sample-tickets.json",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "jira",
+    "atlassian",
+    "workflow-automation",
+    "ticket-triage",
+    "api-integration"
+  ],
+  "author": "Kobey Broussard",
+  "license": "MIT"
+}
