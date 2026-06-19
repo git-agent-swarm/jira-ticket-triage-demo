@@ -56,7 +56,7 @@ Then call `createJiraIssue(ticket, config)` from a backend job or API route. Tes
 
 Built by Kobey Dev Services as an operations/API automation proof.
 
-- Portfolio: https://kobeydev.web.app
+- Portfolio: https://kobeydev.com
 - GitHub org: https://github.com/git-agent-swarm
 - Google Developer profile: https://me.developers.google.com/u/116492041557080639666
 - Atlassian Jira Cloud REST API docs: https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issues/#api-rest-api-3-issue-post
